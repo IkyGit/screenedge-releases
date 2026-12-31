@@ -7,7 +7,8 @@
 [![Latest Release](https://img.shields.io/github/v/release/IkyGit/screenedge-releases?style=flat-square&color=2563EB)](https://github.com/IkyGit/screenedge-releases/releases/latest)
 [![Platform](https://img.shields.io/badge/macOS-14%2B%20Universal-111827?style=flat-square&logo=apple)](https://github.com/IkyGit/screenedge-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/IkyGit/screenedge-releases/total?style=flat-square&color=16A34A)](https://github.com/IkyGit/screenedge-releases/releases)
-[![Support on Ko-fi](https://img.shields.io/badge/support_on-Ko--fi-FF5E5B?style=flat)](https://ko-fi.com/Ikyyyy)
+[![Support on Ko-fi](https://img.shields.io/badge/support_on-Ko--fi-FF5E5B?style=flat&logo=kofi&logoColor=white)](https://ko-fi.com/Ikyyyy)
+
 
 
 
