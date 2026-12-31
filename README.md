@@ -7,7 +7,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/IkyGit/screenedge-releases?style=flat&color=2563EB)](https://github.com/IkyGit/screenedge-releases/releases/latest)
 [![Platform](https://img.shields.io/badge/macOS-14%2B%20Universal-111827?style=flat&logo=apple)](https://github.com/IkyGit/screenedge-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/IkyGit/screenedge-releases/total?style=flat&color=16A34A)](https://github.com/IkyGit/screenedge-releases/releases)
-[![Support on Ko-fi](https://img.shields.io/badge/support_on-Ko--fi-FF5E5B?style=flat&logo=kofi&logoColor=white)](https://ko-fi.com/Ikyyyy)
+[![Support on Ko-fi](https://img.shields.io/badge/support_on-Ko--fi-FF5E5B?style=flat&logo=kofi&logo)](https://ko-fi.com/Ikyyyy)
 
 
 
@@ -82,7 +82,8 @@
 
 If ScreenEdge or TrackpadControl helps your Mac workflow, you can support ongoing development here:
 
-[![Support on Ko-fi](https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?style=for-the-badge)](https://ko-fi.com/Ikyyyy)
+[![Support on Ko-fi](https://img.shields.io/badge/support_on-Ko--fi-FF5E5B?style=flat&logo=kofi&logo)](https://ko-fi.com/Ikyyyy)
+
 
 ---
 
