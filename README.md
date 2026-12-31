@@ -83,7 +83,7 @@
 
 If ScreenEdge or TrackpadControl helps your Mac workflow, you can support ongoing development here:
 
-[![Support on Ko-fi](https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?style=for-the-badge)](https://ko-fi.com/Ikyyyy)
+[![Support on Ko-fi](https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?style=flat&logo=kofi&logoColor=white)](https://ko-fi.com/Ikyyyy)
 
 
 ---
