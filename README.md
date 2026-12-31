@@ -10,8 +10,7 @@
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/Ikyyyy)
 
 
-[Download Latest (`.dmg`)](https://github.com/IkyGit/screenedge-releases/releases/latest/download/ScreenEdge.dmg) · [All Releases](https://github.com/IkyGit/screenedge-releases/releases) · [Report a Bug](https://github.com/IkyGit/screenedge-releases/issues) · [Buy Me a Coffee](https://buymeacoffee.com/Ikyyyy)
-
+[Download Latest (`.dmg`)](https://github.com/IkyGit/screenedge-releases/releases/latest/download/ScreenEdge.dmg) · [All Releases](https://github.com/IkyGit/screenedge-releases/releases) · [Report a Bug](https://github.com/IkyGit/screenedge-releases/issues)
 
 
 </div>
