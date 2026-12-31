@@ -75,6 +75,14 @@
 
 ---
 
+## Support
+
+If ScreenEdge or TrackpadControl makes your Mac workflow smoother, you can support ongoing development here:
+
+- [Support on Ko-fi](https://ko-fi.com/Ikyyyy)
+
+---
+
 ## Distribution Notes
 
 This repository hosts compiled release artifacts only (`.dmg` and `.zip`). Source code is kept private. `ScreenEdge.zip` is used exclusively by the built-in auto-updater; new users should download `ScreenEdge.dmg`.
