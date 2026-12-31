@@ -7,11 +7,10 @@
 [![Latest Release](https://img.shields.io/github/v/release/IkyGit/screenedge-releases?style=flat-square&color=2563EB)](https://github.com/IkyGit/screenedge-releases/releases/latest)
 [![Platform](https://img.shields.io/badge/macOS-14%2B%20Universal-111827?style=flat-square&logo=apple)](https://github.com/IkyGit/screenedge-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/IkyGit/screenedge-releases/total?style=flat-square&color=16A34A)](https://github.com/IkyGit/screenedge-releases/releases)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/Ikyyyy)
 
 
-[Download Latest (`.dmg`)](https://github.com/IkyGit/screenedge-releases/releases/latest/download/ScreenEdge.dmg) · [All Releases](https://github.com/IkyGit/screenedge-releases/releases) · [Report a Bug](https://github.com/IkyGit/screenedge-releases/issues)
 
+[Download Latest (`.dmg`)](https://github.com/IkyGit/screenedge-releases/releases/latest/download/ScreenEdge.dmg) · [All Releases](https://github.com/IkyGit/screenedge-releases/releases)
 
 </div>
 
@@ -73,16 +72,6 @@
 - **App moved / relocated prompt:** Always run `ScreenEdge.app` from `/Applications` so **Launch at Login** and **Auto-Update** work properly.
 - **Update failed:** Check `/tmp/screenedge_updater.log` or download the latest `.dmg` manually from the [Releases](https://github.com/IkyGit/screenedge-releases/releases) page.
 - **Native macOS HUD still shows:** Ensure **Hide macOS System HUD** is turned on in the menu bar popover.
-
----
-
-## Support
-
-If you enjoy using this app and find it helpful, consider buying me a coffee! It helps keep the app free and actively maintained.
-
-<a href="https://buymeacoffee.com/Ikyyyy" target="_blank">
-  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="42">
-</a>
 
 ---
 
